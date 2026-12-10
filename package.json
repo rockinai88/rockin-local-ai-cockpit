@@ -25,15 +25,15 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.64.1",
+    "@playwright/test": "^1.65.2",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
     "@types/node": "^26.6.6",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
-    "@types/three": "^0.186.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "eslint": "^10.15.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "eslint": "^10.16.0",
     "globals": "^17.15.0",
     "jsdom": "^31.0.1",
     "prettier": "^3.10.2",
@@ -48,8 +48,8 @@
     "fastify": "^5.12.8",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "systeminformation": "^5.33.19",
-    "three": "^0.186.1"
+    "systeminformation": "^5.33.32",
+    "three": "^0.187.0"
   },
   "type": "module"
 }
